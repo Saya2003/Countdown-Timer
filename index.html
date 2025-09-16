@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Countdown Timer</title>
+</head>
+<body>
+    <h1 id="eventTitle">We are Coming Soon!</h1>
+
+    <div class="input-container">
+        <label for="event-select">Select an Event:</label>
+        <select id="event-select">
+            <option value="custom" selected>Custom Date</option>
+            <option value="newYear">New Year's Day</option>
+            <option value="christmas">Christmas</option>
+            <option value="halloween">Halloween</option>
+            <option value="other">Other</option>
+        </select>
+        
+        <label for="targetDateInput">Set a Date:</label>
+        <input type="date" id="targetDateInput">
+
+        <label for="timezone-select">Select Timezone:</label>
+        <select id="timezone-select">
+            <option value="America/New_York">New York (EST)</option>
+            <option value="Europe/London">London (GMT)</option>
+            <option value="Asia/Tokyo">Tokyo (JST)</option>
+            <option value="Australia/Sydney">Sydney (AEST)</option>
+            <option value="UTC" selected>UTC</option>
+        </select>
+
+        <label for="eventDescriptionInput">Event Title:</label>
+        <input type="text" id="eventDescriptionInput" placeholder="e.g., My Birthday!">
+        
+        <button id="startButton">Start Countdown</button>
+        <button id="resetButton">Reset</button>
+        <button id="testConfettiButton">Test Confetti</button>
+    </div>
+
+    <div class="countdown">
+        <div class="timer">
+            <span class="time" id="days">00</span>
+            <span class="label">Days</span>
+        </div>
+        <div class="timer">
+            <span class="time" id="hours">00</span>
+            <span class="label">Hours</span>
+        </div>
+        <div class="timer">
+            <span class="time" id="mins">00</span>
+            <span class="label">Mins</span>
+        </div>
+        <div class="timer">
+            <span class="time" id="secs">00</span>
+            <span class="label">Secs</span>
+        </div>
+    </div>
+    
+    <progress id="progressBar" value="0"></progress>
+    
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
